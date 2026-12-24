@@ -1,19 +1,5 @@
-## Hi there 👋
- C# / C++ / Rust Developper 
-
-  
-<!--
-**triuyen/triuyen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: triuyentang@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## README👋
+![Demo of the app](docs/demo.gif)
 
 <img src="https://leetcard.jacoblin.cool/triuyen?theme=dark&font=IBM%20Plex%20Sans%20Hebrew&ext=heatmap" width="400">
 
